@@ -1,4 +1,4 @@
-Welcome to the 44643Sec02Team04Spring2024FinalProject wiki!
+# ## Welcome to the 44643Sec02Team04Spring2024FinalProject wiki!
 Title: HOUSEHOLD RETAIL STORE
 Information  about the application:
 
