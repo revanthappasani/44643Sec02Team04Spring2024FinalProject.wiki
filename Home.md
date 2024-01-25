@@ -40,5 +40,22 @@ QA and Testing specialist: Gadiparthi Akash
 Conduct thorough testing of the iOS application to identify and report bugs.
 Develop and execute test plans, including unit testing, integration testing, and user acceptance testing.
 Work closely with the development team to ensure high code quality and reliability.
-Assist in the documentation of testing processes and results
+Assist in the documentation of testing processes and results.
+
+## Work Breakdown Structure (WBS)
+
+1. **Project Planning**
+
+2. **UI/UX Design**
+   - Design user interface screens
+
+3. **iOS Development**
+   - Implement core features
+   - Implement CRUD operations
+
+4. **API Integration**
+   - Integrate with Appstore API
+
+5. **Testing**
+   - Conduct Unit testing
 
