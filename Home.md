@@ -42,6 +42,8 @@ Develop and execute test plans, including unit testing, integration testing, and
 Work closely with the development team to ensure high code quality and reliability.
 Assist in the documentation of testing processes and results.
 
+UI Design And Navigation:
+
 LOGIN PAGE:
 Screen 1 Navigation Description: It is a login page, a new user could log in by clicking the new user option it would redirect to the register page, or else the user who already has an Account by entering login credentials can enter  into the home page.
  
