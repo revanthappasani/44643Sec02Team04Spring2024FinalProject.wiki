@@ -42,6 +42,34 @@ Develop and execute test plans, including unit testing, integration testing, and
 Work closely with the development team to ensure high code quality and reliability.
 Assist in the documentation of testing processes and results.
 
+LOGIN PAGE:
+Screen 1 Navigation Description: It is a login page, a new user could log in by clicking the new user option it would redirect to the register page, or else the user who already has an Account by entering login credentials can enter  into the home page.
+ 
+REGISTER PAGE:
+Screen 2 Navigation Description: This is a register page, where first-time users can create their account by giving details like first name, last name, mobile number, or email and creating a password. By clicking  the continue button user can enter into homepage.
+
+HOME PAGE :
+Screen 3 Description: This is a home page where users can find search options and, a barcode scanner.
+Using the search option users can explore different products and bottom of the screen users can find navigations like homepage button, promotion page, cart page, and settings page By clicking these options it would redirect to a selected page.
+ 
+It also home page, when we scroll down, we can see different promotions, deals, and offers options.
+ 
+PRODUCT PAGE:
+Screen 4 Navigation description: The user is willing to buy a laptop so he searches in the search bar, there user can find multiple laptops with different specifications. There a user can find the filters button by clicking the filters button which will redirect to the filters page.
+
+FILTER PAGE:
+Screen 5 Navigation Description: in the filters page user can find multiple options like brands, prices, and deals. 
+Under the brands option users can find different brands of laptops with required specifications like (HP, DELL, SAMSUNG, APPLE, ASUS). under the price and deals option, users can find ranges like under $500 and a range of prices, and also users can see more option by clicking it they can find more options.
+ 
+CART PAGE:
+Screen 6 Navigation Description: This is the final screen for the user, when the user finalizes a product to buy, he can have 2 options either Add to cart or buy now options. If the user clicks the add to cart option, it will redirect to the cart page.	
+  
+Navigation:
+The above screens are promotions, cart, settings, and the Home page.
+The promotions page is a kind of social platform where owners promote their products in the form of videos.
+On the settings page, users can have options like customer service and settings and a sign-in button.
+
+
 
 
 ## Work Breakdown Structure (WBS)
