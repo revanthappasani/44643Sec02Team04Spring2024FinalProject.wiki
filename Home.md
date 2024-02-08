@@ -60,7 +60,8 @@ Assist in the documentation of testing processes and results.
 
 5. **Testing**
    - Conduct Unit testing
-Work flow for the Project
+
+6.**Work flow for the Project**
 ![image](https://github.com/revanthappasani/44643Sec02Team04Spring2024FinalProject/assets/143126804/6bcf3fe9-cf2b-49ee-b16a-09e3237eb667)
 
 
