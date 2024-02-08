@@ -42,6 +42,8 @@ Develop and execute test plans, including unit testing, integration testing, and
 Work closely with the development team to ensure high code quality and reliability.
 Assist in the documentation of testing processes and results.
 
+
+
 ## Work Breakdown Structure (WBS)
 
 1. **Project Planning**
@@ -58,4 +60,7 @@ Assist in the documentation of testing processes and results.
 
 5. **Testing**
    - Conduct Unit testing
+Work flow for the Project
+![image](https://github.com/revanthappasani/44643Sec02Team04Spring2024FinalProject/assets/143126804/6bcf3fe9-cf2b-49ee-b16a-09e3237eb667)
+
 
