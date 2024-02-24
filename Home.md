@@ -94,4 +94,7 @@ On the settings page, users can have options like customer service and settings 
 6.**Work flow for the Project**
 ![image](https://github.com/revanthappasani/44643Sec02Team04Spring2024FinalProject/assets/143126804/6bcf3fe9-cf2b-49ee-b16a-09e3237eb667)
 
+7.Added UI part (Login page, Register page, and Home page)
+8.Created cocoa touch class and added few connections into it .
+
 
