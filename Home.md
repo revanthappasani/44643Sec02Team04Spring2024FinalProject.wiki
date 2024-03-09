@@ -96,5 +96,9 @@ On the settings page, users can have options like customer service and settings 
 
 7.Added UI part (Login page, Register page, and Home page)
 8.Created cocoa touch class and added few connections into it .
+9.###Sprint04 
+created view controllers for Login page,Register page,Home page and also outlets and actions too.
+Added segue for those controllers.
+Added Authentication code for Login page and register page.
 
 
