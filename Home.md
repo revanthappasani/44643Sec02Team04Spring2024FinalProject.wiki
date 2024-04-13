@@ -101,4 +101,7 @@ created view controllers for Login page,Register page,Home page and also outlets
 Added segue for those controllers.
 Added Authentication code for Login page and register page.
 
+10.###Sprint06
+updated screens and made few changes
+
 
